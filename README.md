@@ -38,3 +38,10 @@ npm run build
 
 The site intentionally uses Server Components only, plain CSS, and no UI or
 animation libraries.
+
+## Deployment
+
+The production site is hosted by Vercel, deployed automatically from the
+GitHub `main` branch, and connected to the domain through Cloudflare DNS. See
+[DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for the complete setup, publishing
+workflow, and troubleshooting notes.
